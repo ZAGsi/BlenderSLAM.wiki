@@ -66,7 +66,7 @@ git clone https://github.com/uoip/g2opy.git
 I had the same issue as: [https://github.com/uoip/g2opy/issues/48](https://github.com/uoip/g2opy/issues/48), where some Eigen3 library referenced something incorrectly. So, before continuing, replace in g2opy/python/core/eigen_types.h:
 
 ```c
-				.def("x", (double (Eigen::Quaterniond::*) () const) &Eigen::Quaterniond::x)
+	.def("x", (double (Eigen::Quaterniond::*) () const) &Eigen::Quaterniond::x)
         .def("y", (double (Eigen::Quaterniond::*) () const) &Eigen::Quaterniond::y)
         .def("z", (double (Eigen::Quaterniond::*) () const) &Eigen::Quaterniond::z)
         .def("w", (double (Eigen::Quaterniond::*) () const) &Eigen::Quaterniond::w)
