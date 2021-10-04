@@ -99,8 +99,8 @@ Option 2: Install 1.0 version from github
 git clone https://github.com/uhlik/bpy.git
 ```
 
-<img src="install.PNG" height="250">
 <img src="preferences.PNG" height="250">
+<img src="install.PNG" height="250">
     
 - Install blender_stereo_ptam
     - Download ZIP of this github repo.
