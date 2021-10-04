@@ -99,7 +99,7 @@ Option 2: Install 1.0 version from github
 git clone https://github.com/uhlik/bpy.git
 ```
 
-<img src="https://raw.githubusercontent.com/wiki/LaurensJN/blender_stereo_ptam/install.PNG" height="250">
+<img src="install.PNG" height="250">
 \t <img src="https://raw.githubusercontent.com/wiki/LaurensJN/blender_stereo_ptam/preferences.PNG" height="250">
 
 ![preferences](preferences.PNG)
