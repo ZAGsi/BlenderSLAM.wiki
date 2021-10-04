@@ -7,39 +7,38 @@ Blender should be installed before g2opy, because Blender uses it's own python v
 
 - Setup environment variables for blender and python:
     
-    *this step is important! If the blender python version is not 3.9, replace all 'python3.9' with your python version.*
-    
-    Open ~/.bash_aliases
-    
-    ```bash
-    vi ~/.bash_aliases
-    ```
-    
-    put following aliases in there:
-    
-    ```bash
-    alias blender="path/to/blender/blender"
-    alias python3.9="path/to/blender/2.93/python/bin"
-    ```
-    
-    save & close with ":wq"
-    
-    activate aliases by typing:
-    
-    ```bash
-    source ~/.bash_aliases
-    ```
-    
-    - Install numpy, cv2:
-    
-    ```bash
-    sudo apt update
-    python3.9 -m ensurepip
-    python3.9 -m pip install numpy opencv-contrib-python
-    sudo apt install libpython3.9-dev
-    ```
-    
-    - libpython3.X-dev is needed to build a shared library using a C extension file.
+*this step is important! If the blender python version is not 3.9, replace all 'python3.9' with your python version.*
+
+Open ~/.bash_aliases
+
+```bash
+vi ~/.bash_aliases
+```
+
+put following aliases in there:
+
+```bash
+alias blender="path/to/blender/blender"
+alias python3.9="path/to/blender/2.93/python/bin"
+```
+
+save & close with ":wq"
+
+activate aliases by typing:
+
+```bash
+source ~/.bash_aliases
+```
+
+- Install numpy, cv2
+- libpython3.X-dev is needed to build a shared library using a C extension file
+
+```bash
+sudo apt update
+python3.9 -m ensurepip
+python3.9 -m pip install numpy opencv-contrib-python
+sudo apt install libpython3.9-dev
+```
 
 ### Stereo-PTAM
 
@@ -92,12 +91,20 @@ make -j8
 cd ..
 python3.9 setup.py install
 ```
-
-- Install blender_stereo_ptam
-
+- Install Point Cloud Visualizer
+Option 1: Install full version from the Blender Market (www.blendermarket.com)
+Option 2: Install 1.0 version from github
+    - Clone PCV and add space_view3d_point_cloud_visualizer.py to the add-ons
 ```bash
-git clone https://github.com/LaurensJN/blender_stereo_ptam.git
+git clone https://github.com/uhlik/bpy.git
 ```
+![preferences]("/preferences.PNG")
+![installation]("/install.PNG")
+
+    
+- Install blender_stereo_ptam
+    - Download ZIP of this github repo.
+    - Open Blender, go to preferences and add library
 
 - Try out stereo_ptam
     - Download KITTI dataset (grayscale odometry is least amount of data ~20gb): [http://www.cvlibs.net/datasets/kitti/eval_odometry.php](http://www.cvlibs.net/datasets/kitti/eval_odometry.php). However, if grayscale instead of colour is used, the sequences/00/image_00 & sequences/00/image_01 directories sould be renamed to sequences/00/image_02 & sequences/00/image_03.
