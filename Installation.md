@@ -75,7 +75,7 @@ I had the same issue as: [https://github.com/uoip/g2opy/issues/48](https://githu
 To:
 
 ```c
-				.def("x", [](const Eigen::Quaterniond& q) { return q.x(); })
+	.def("x", [](const Eigen::Quaterniond& q) { return q.x(); })
         .def("y", [](const Eigen::Quaterniond& q) { return q.y(); })
         .def("z", [](const Eigen::Quaterniond& q) { return q.z(); })
         .def("w", [](const Eigen::Quaterniond& q) { return q.w(); })
