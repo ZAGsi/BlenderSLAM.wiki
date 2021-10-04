@@ -100,11 +100,7 @@ git clone https://github.com/uhlik/bpy.git
 ```
 
 <img src="install.PNG" height="250">
-\t <img src="https://raw.githubusercontent.com/wiki/LaurensJN/blender_stereo_ptam/preferences.PNG" height="250">
-
-![preferences](preferences.PNG)
-![installation](install.PNG)
-
+<img src="preferences.PNG" height="250">
     
 - Install blender_stereo_ptam
     - Download ZIP of this github repo.
