@@ -98,8 +98,8 @@ Option 2: Install 1.0 version from github
 ```bash
 git clone https://github.com/uhlik/bpy.git
 ```
-![preferences]("/preferences.PNG")
-![installation]("/install.PNG")
+![preferences]("https://github.com/LaurensJN/blender_stereo_ptam/wiki/preferences.PNG")
+![installation]("https://github.com/LaurensJN/blender_stereo_ptam/wiki/install.PNG")
 
     
 - Install blender_stereo_ptam
