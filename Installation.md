@@ -107,9 +107,9 @@ git clone https://github.com/uhlik/bpy.git
     - Open Blender, go to preferences and add library
 
 ### Try out stereo_ptam library
-    - Download KITTI dataset (grayscale odometry is least amount of data ~20gb): [http://www.cvlibs.net/datasets/kitti/eval_odometry.php](http://www.cvlibs.net/datasets/kitti/eval_odometry.php). However, if grayscale instead of colour is used, the sequences/00/image_00 & sequences/00/image_01 directories sould be renamed to sequences/00/image_02 & sequences/00/image_03.
-    - Unzip blender_stereo_ptam
-    - Navigate to blender_stereo_ptam/stereo_ptam dir and try out:
+- Download KITTI dataset (grayscale odometry is least amount of data ~20gb): [http://www.cvlibs.net/datasets/kitti/eval_odometry.php](http://www.cvlibs.net/datasets/kitti/eval_odometry.php). However, if grayscale instead of colour is used, the sequences/00/image_00 & sequences/00/image_01 directories sould be renamed to sequences/00/image_02 & sequences/00/image_03.
+- Unzip blender_stereo_ptam
+- Navigate to blender_stereo_ptam/stereo_ptam dir and try out:
 
 ```bash
 cd blender_stereo_ptam/stereo_ptam
