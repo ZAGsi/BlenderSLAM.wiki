@@ -80,7 +80,7 @@ To:
         .def("w", [](const Eigen::Quaterniond& q) { return q.w(); })
 ```
 
-Continue in the power shell:
+Continue to build the library in the power shell. Make sure you bind the correct python version:
 
 ```bash
 cd g2opy
@@ -92,9 +92,9 @@ cd ..
 python3.9 setup.py install
 ```
 - Install Point Cloud Visualizer
-Option 1: Install full version from the Blender Market (www.blendermarket.com)
-Option 2: Install 1.0 version from github
-    - Clone PCV and add space_view3d_point_cloud_visualizer.py to the add-ons
+Option 1: Install full version from the Blender Market (www.blendermarket.com).
+Option 2: Install 1.0 version from GitHub:
+    - Clone PCV and add space_view3d_point_cloud_visualizer.py to the add-ons (see images).
 ```bash
 git clone https://github.com/uhlik/bpy.git
 ```
@@ -104,7 +104,7 @@ git clone https://github.com/uhlik/bpy.git
     
 - Install blender_stereo_ptam
     - Download ZIP of this github repo.
-    - Open Blender, go to preferences and add library
+    - Open Blender, go to preferences and install the ZIP as an add-on.
 
 ### Try out stereo_ptam library
 - Download KITTI dataset (grayscale odometry is least amount of data ~20gb): [http://www.cvlibs.net/datasets/kitti/eval_odometry.php](http://www.cvlibs.net/datasets/kitti/eval_odometry.php). However, if grayscale instead of colour is used, the sequences/00/image_00 & sequences/00/image_01 directories sould be renamed to sequences/00/image_02 & sequences/00/image_03.
