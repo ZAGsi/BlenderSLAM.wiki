@@ -30,13 +30,13 @@ activate aliases by typing:
 source ~/.bash_aliases
 ```
 
-- Install numpy, cv2
+- Install numpy, cv2, ruamel.yaml, tqdm
 - libpython3.X-dev is needed to build a shared library using a C extension file
 
 ```bash
 sudo apt update
 python3.9 -m ensurepip
-python3.9 -m pip install numpy opencv-contrib-python ruamel.yaml
+python3.9 -m pip install numpy opencv-contrib-python ruamel.yaml tqdm
 sudo apt install libpython3.9-dev
 ```
 
