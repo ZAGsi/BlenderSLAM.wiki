@@ -36,7 +36,7 @@ source ~/.bash_aliases
 ```bash
 sudo apt update
 python3.9 -m ensurepip
-python3.9 -m pip install numpy opencv-contrib-python
+python3.9 -m pip install numpy opencv-contrib-python ruamel.yaml
 sudo apt install libpython3.9-dev
 ```
 
